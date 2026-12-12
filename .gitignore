@@ -1,0 +1,10 @@
+/.cache/
+/dist/
+/.vs/
+*.pdf
+*.zip
+*.tmp
+*.exe
+*.dll
+*.user
+Thumbs.db
